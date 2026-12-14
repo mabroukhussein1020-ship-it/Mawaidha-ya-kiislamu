@@ -1,0 +1,6 @@
+{
+  "name": "Mawaidha ya Kiislamu",
+  "description": "Offline Islamic video player app for Mawaidha ya Kiislamu with play, pause, shuffle, repeat, full screen, and admin video management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
